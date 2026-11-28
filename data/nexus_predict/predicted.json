@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated_utc": "2026-11-21T22:21:18Z",
+ "generated_utc": "2026-11-28T22:28:17Z",
  "label": "Predicted, not confirmed",
  "method": [
   "NEXUS predicted links: for every listed company (not only the NIFTY 500), the other listed companies most likely to have a\nrevenue relationship with it (customer, supplier or group trade) that the filings read so far do NOT confirm.\nA prediction is a model estimate, never a fact: the page labels it \"Predicted, not confirmed\", shows the evidence behind\nit, and shows the model's measured hit rate. Confirmed links (data/supply_graph.json) are never repeated as predictions.",
@@ -9,51 +9,51 @@
   "  python scripts/nexus_predict.py      -> data/nexus_predict/predicted.json (summary + test) and data/nexus_predict/links/<A-Z0>.json"
  ],
  "weights": {
-  "corr": -1.6949,
-  "lead": -1.0939,
-  "ment": 2.0777,
-  "ment_sup": 5.7873,
-  "txt": 9.6173,
-  "txt_cross": 8.3529,
-  "group": -2.009,
-  "size": 0.5263
+  "corr": 0.3799,
+  "lead": -2.5305,
+  "ment": 3.1134,
+  "ment_sup": 5.7219,
+  "txt": 9.9753,
+  "txt_cross": 8.0091,
+  "group": -3.6913,
+  "size": 0.4564
  },
  "test": {
   "all_evidence": {
-   "tests": 339,
-   "hit10": 0.605,
-   "hit50": 0.785,
+   "tests": 481,
+   "hit10": 0.611,
+   "hit50": 0.809,
    "median_rank": 5,
-   "candidates": 3206,
+   "candidates": 3218,
    "random_hit10": 0.0031,
-   "random_hit50": 0.0156
+   "random_hit50": 0.0155
   },
   "without_filings": {
-   "tests": 339,
-   "hit10": 0.127,
-   "hit50": 0.383,
-   "median_rank": 88,
-   "candidates": 3206,
+   "tests": 481,
+   "hit10": 0.123,
+   "hit50": 0.358,
+   "median_rank": 90,
+   "candidates": 3218,
    "random_hit10": 0.0031,
-   "random_hit50": 0.0156
+   "random_hit50": 0.0155
   },
   "price_only": {
-   "tests": 339,
-   "hit10": 0.038,
-   "hit50": 0.127,
-   "median_rank": 348,
-   "candidates": 3206,
+   "tests": 481,
+   "hit10": 0.033,
+   "hit50": 0.125,
+   "median_rank": 503,
+   "candidates": 3218,
    "random_hit10": 0.0031,
-   "random_hit50": 0.0156
+   "random_hit50": 0.0155
   },
   "note": "Confirmed links were found in the same filings the mention evidence reads, so the all-evidence number flatters the model; the without-filings number is the fair one."
  },
  "coverage": {
-  "companies": 3207,
-  "with_profile": 2643,
-  "with_price": 2631,
-  "filings_read": 2341,
-  "confirmed_listed_links": 171,
+  "companies": 3219,
+  "with_profile": 2649,
+  "with_price": 2638,
+  "filings_read": 2429,
+  "confirmed_listed_links": 243,
   "industries": 127
  },
  "top_k": 10
