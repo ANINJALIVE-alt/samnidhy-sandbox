@@ -1,7 +1,7 @@
 {
   "session_date": "2026-11-27",
   "source": {
-    "session_file": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_27112026.csv",
+    "session_file": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_29112026.csv",
     "universe": "https://niftyindices.com/IndexConstituent/ind_nifty500list.csv",
     "universe_source": "downloaded"
   },
@@ -135,6 +135,6 @@
     }
   ],
   "skipped": [],
-  "fetched_at_utc": "2026-11-29T04:30:29+00:00",
-  "fetched_at_ist": "29 Nov 2026, 10:00 AM IST"
+  "fetched_at_utc": "2026-11-29T14:22:16+00:00",
+  "fetched_at_ist": "29 Nov 2026, 07:52 PM IST"
 }
