@@ -1,0 +1,140 @@
+{
+  "session_date": "2026-11-30",
+  "source": {
+    "session_file": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_30112026.csv",
+    "universe": "https://niftyindices.com/IndexConstituent/ind_nifty500list.csv",
+    "universe_source": "downloaded"
+  },
+  "settings": {
+    "picks": {
+      "gainers_count": 3,
+      "losers_count": 3
+    },
+    "filters": {
+      "universe_name": "NIFTY 500",
+      "universe_url": "https://niftyindices.com/IndexConstituent/ind_nifty500list.csv",
+      "series": [
+        "EQ"
+      ],
+      "min_price": 50,
+      "min_turnover_crore": 10,
+      "max_abs_move_pct": 30,
+      "min_history_years": 1,
+      "exclude_prefixes": [
+        "DUMMY"
+      ],
+      "exclude_symbols": []
+    }
+  },
+  "universe_count": 495,
+  "eligible_count": 462,
+  "gainers": [
+    {
+      "group": "gainer",
+      "rank": 1,
+      "label": "Top Gainer #1",
+      "symbol": "IGIL",
+      "yahoo_ticker": "IGIL.NS",
+      "name": "International Gemological Institute Ltd.",
+      "industry": "Services",
+      "prev_close": 429.65,
+      "open": 436.1,
+      "high": 472.6,
+      "low": 435.05,
+      "close": 470.9,
+      "pct_change": 9.6008,
+      "volume": 5187748,
+      "turnover_crore": 241.75
+    },
+    {
+      "group": "gainer",
+      "rank": 2,
+      "label": "Top Gainer #2",
+      "symbol": "BOSCHLTD",
+      "yahoo_ticker": "BOSCHLTD.NS",
+      "name": "Bosch Ltd.",
+      "industry": "Automobile and Auto Components",
+      "prev_close": 49170.0,
+      "open": 49955.0,
+      "high": 53600.0,
+      "low": 49650.0,
+      "close": 53100.0,
+      "pct_change": 7.9927,
+      "volume": 225332,
+      "turnover_crore": 1183.46
+    },
+    {
+      "group": "gainer",
+      "rank": 3,
+      "label": "Top Gainer #3",
+      "symbol": "CUPID",
+      "yahoo_ticker": "CUPID.NS",
+      "name": "Cupid Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "prev_close": 389.5,
+      "open": 391.55,
+      "high": 422.0,
+      "low": 389.9,
+      "close": 419.95,
+      "pct_change": 7.8177,
+      "volume": 34032677,
+      "turnover_crore": 1410.33
+    }
+  ],
+  "losers": [
+    {
+      "group": "loser",
+      "rank": 1,
+      "label": "Top Loser #1",
+      "symbol": "J&KBANK",
+      "yahoo_ticker": "J&KBANK.NS",
+      "name": "Jammu & Kashmir Bank Ltd.",
+      "industry": "Financial Services",
+      "prev_close": 166.39,
+      "open": 166.5,
+      "high": 170.19,
+      "low": 153.92,
+      "close": 155.77,
+      "pct_change": -6.3826,
+      "volume": 6853575,
+      "turnover_crore": 110.71
+    },
+    {
+      "group": "loser",
+      "rank": 2,
+      "label": "Top Loser #2",
+      "symbol": "CEMPRO",
+      "yahoo_ticker": "CEMPRO.NS",
+      "name": "Cemindia Projects Ltd.",
+      "industry": "Construction",
+      "prev_close": 1405.6,
+      "open": 1410.1,
+      "high": 1434.1,
+      "low": 1310.1,
+      "close": 1321.3,
+      "pct_change": -5.9974,
+      "volume": 477500,
+      "turnover_crore": 64.67
+    },
+    {
+      "group": "loser",
+      "rank": 3,
+      "label": "Top Loser #3",
+      "symbol": "NAM-INDIA",
+      "yahoo_ticker": "NAM-INDIA.NS",
+      "name": "Nippon Life India Asset Management Ltd.",
+      "industry": "Financial Services",
+      "prev_close": 1047.0,
+      "open": 1047.0,
+      "high": 1060.65,
+      "low": 985.65,
+      "close": 990.15,
+      "pct_change": -5.4298,
+      "volume": 2802795,
+      "turnover_crore": 281.81
+    }
+  ],
+  "skipped": [],
+  "fetched_at_utc": "2026-11-30T14:41:45+00:00",
+  "fetched_at_ist": "30 Nov 2026, 08:11 PM IST"
+}

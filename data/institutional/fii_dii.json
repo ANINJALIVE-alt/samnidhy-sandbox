@@ -532,8 +532,21 @@
     "out_cr": 12625.12,
     "net_cr": 1634.33
    }
+  },
+  {
+   "date": "2026-11-30",
+   "dii": {
+    "in_cr": 21393.33,
+    "out_cr": 23698.88,
+    "net_cr": -2305.55
+   },
+   "fii": {
+    "in_cr": 75861.33,
+    "out_cr": 69555.96,
+    "net_cr": 6305.37
+   }
   }
  ],
  "source": "NSE FII/DII report (provisional, cash market, Rs crore)",
- "updated_ist": "30 Nov 2026, 10:18 AM IST"
+ "updated_ist": "30 Nov 2026, 08:14 PM IST"
 }
