@@ -1,0 +1,140 @@
+{
+  "session_date": "2026-12-01",
+  "source": {
+    "session_file": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_01122026.csv",
+    "universe": "https://niftyindices.com/IndexConstituent/ind_nifty500list.csv",
+    "universe_source": "downloaded"
+  },
+  "settings": {
+    "picks": {
+      "gainers_count": 3,
+      "losers_count": 3
+    },
+    "filters": {
+      "universe_name": "NIFTY 500",
+      "universe_url": "https://niftyindices.com/IndexConstituent/ind_nifty500list.csv",
+      "series": [
+        "EQ"
+      ],
+      "min_price": 50,
+      "min_turnover_crore": 10,
+      "max_abs_move_pct": 30,
+      "min_history_years": 1,
+      "exclude_prefixes": [
+        "DUMMY"
+      ],
+      "exclude_symbols": []
+    }
+  },
+  "universe_count": 495,
+  "eligible_count": 447,
+  "gainers": [
+    {
+      "group": "gainer",
+      "rank": 1,
+      "label": "Top Gainer #1",
+      "symbol": "MTARTECH",
+      "yahoo_ticker": "MTARTECH.NS",
+      "name": "MTAR Technologies Ltd.",
+      "industry": "Capital Goods",
+      "prev_close": 5873.0,
+      "open": 6252.0,
+      "high": 7047.5,
+      "low": 6252.0,
+      "close": 7047.5,
+      "pct_change": 19.9983,
+      "volume": 1406058,
+      "turnover_crore": 970.57
+    },
+    {
+      "group": "gainer",
+      "rank": 2,
+      "label": "Top Gainer #2",
+      "symbol": "HEGAM",
+      "yahoo_ticker": "HEGAM.NS",
+      "name": "HEG Advanced Materials Ltd.",
+      "industry": "Capital Goods",
+      "prev_close": 277.37,
+      "open": 281.0,
+      "high": 332.85,
+      "low": 279.4,
+      "close": 331.8,
+      "pct_change": 19.6236,
+      "volume": 44239546,
+      "turnover_crore": 1407.85
+    },
+    {
+      "group": "gainer",
+      "rank": 3,
+      "label": "Top Gainer #3",
+      "symbol": "AFCONS",
+      "yahoo_ticker": "AFCONS.NS",
+      "name": "Afcons Infrastructure Ltd.",
+      "industry": "Construction",
+      "prev_close": 215.97,
+      "open": 244.02,
+      "high": 259.16,
+      "low": 225.5,
+      "close": 245.26,
+      "pct_change": 13.5621,
+      "volume": 76496506,
+      "turnover_crore": 1869.51
+    }
+  ],
+  "losers": [
+    {
+      "group": "loser",
+      "rank": 1,
+      "label": "Top Loser #1",
+      "symbol": "TVSMOTOR",
+      "yahoo_ticker": "TVSMOTOR.NS",
+      "name": "TVS Motor Company Ltd.",
+      "industry": "Automobile and Auto Components",
+      "prev_close": 4613.9,
+      "open": 4567.7,
+      "high": 4569.3,
+      "low": 4302.0,
+      "close": 4371.0,
+      "pct_change": -5.2645,
+      "volume": 1555972,
+      "turnover_crore": 687.56
+    },
+    {
+      "group": "loser",
+      "rank": 2,
+      "label": "Top Loser #2",
+      "symbol": "HEROMOTOCO",
+      "yahoo_ticker": "HEROMOTOCO.NS",
+      "name": "Hero MotoCorp Ltd.",
+      "industry": "Automobile and Auto Components",
+      "prev_close": 5732.0,
+      "open": 5621.0,
+      "high": 5625.0,
+      "low": 5450.0,
+      "close": 5450.0,
+      "pct_change": -4.9197,
+      "volume": 928464,
+      "turnover_crore": 513.98
+    },
+    {
+      "group": "loser",
+      "rank": 3,
+      "label": "Top Loser #3",
+      "symbol": "ADANIGREEN",
+      "yahoo_ticker": "ADANIGREEN.NS",
+      "name": "Adani Green Energy Ltd.",
+      "industry": "Power",
+      "prev_close": 1274.8,
+      "open": 1269.0,
+      "high": 1269.8,
+      "low": 1200.1,
+      "close": 1215.0,
+      "pct_change": -4.6909,
+      "volume": 10155272,
+      "turnover_crore": 1238.46
+    }
+  ],
+  "skipped": [],
+  "fetched_at_utc": "2026-12-01T15:38:06+00:00",
+  "fetched_at_ist": "01 Dec 2026, 09:08 PM IST"
+}
