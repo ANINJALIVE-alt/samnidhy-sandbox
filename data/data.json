@@ -1,6 +1,6 @@
 {
   "site_name": "Samnidhy Sandbox",
-  "generated_on": "2026-12-01T03:47:22+00:00",
+  "generated_on": "2026-12-01T05:39:43+00:00",
   "session_date": "2026-11-30",
   "source": "NSE end-of-day file (picks and session moves); Yahoo Finance via yfinance (price history, P/E, market cap)",
   "trading_days_per_year": 252,
@@ -40,8 +40,8 @@
         "turnover_crore": 241.75
       },
       "latest_close": 470.9,
-      "trailing_pe": 32.3002,
-      "market_cap": 207847211008,
+      "trailing_pe": 31.95769,
+      "market_cap": 205643186176,
       "history": {
         "first_date": "2024-12-30",
         "trading_days": 472,
@@ -69,8 +69,8 @@
         "turnover_crore": 1183.46
       },
       "latest_close": 53100.0,
-      "trailing_pe": 56.382935,
-      "market_cap": 1554444451840,
+      "trailing_pe": 57.587788,
+      "market_cap": null,
       "history": {
         "first_date": "2021-11-23",
         "trading_days": 1239,
@@ -98,8 +98,8 @@
         "turnover_crore": 1410.33
       },
       "latest_close": 419.95,
-      "trailing_pe": 322.72726,
-      "market_cap": 572825468928,
+      "trailing_pe": 341.03998,
+      "market_cap": 573228843008,
       "history": {
         "first_date": "2021-11-23",
         "trading_days": 1239,
@@ -127,8 +127,8 @@
         "turnover_crore": 110.71
       },
       "latest_close": 155.77,
-      "trailing_pe": 7.390574,
-      "market_cap": 174405287936,
+      "trailing_pe": 7.2809143,
+      "market_cap": 171817500672,
       "history": {
         "first_date": "2021-11-23",
         "trading_days": 1237,
@@ -156,8 +156,8 @@
         "turnover_crore": 64.67
       },
       "latest_close": 1321.3,
-      "trailing_pe": 36.55846,
-      "market_cap": 245079670784,
+      "trailing_pe": 36.574966,
+      "market_cap": 245190328320,
       "history": {
         "first_date": "2021-11-23",
         "trading_days": 1239,
@@ -185,8 +185,8 @@
         "turnover_crore": 281.81
       },
       "latest_close": 990.15,
-      "trailing_pe": 42.44454,
-      "market_cap": 636924329984,
+      "trailing_pe": 40.245373,
+      "market_cap": 640509345792,
       "history": {
         "first_date": "2021-11-23",
         "trading_days": 1238,
@@ -196,7 +196,7 @@
       "annualised_return": 0.210819,
       "total_return": 0.44285,
       "annualised_volatility": 0.40212,
-      "max_drawdown": -0.323046,
+      "max_drawdown": -0.323047,
       "beta": 1.6758
     }
   },
@@ -292,7 +292,7 @@
       "CUPID.NS": 0.014946,
       "J&KBANK.NS": 0.030327,
       "CEMPRO.NS": 0.028032,
-      "NAM-INDIA.NS": 0.045465
+      "NAM-INDIA.NS": 0.045466
     },
     "CUPID.NS": {
       "IGIL.NS": 0.02956,
@@ -320,7 +320,7 @@
     },
     "NAM-INDIA.NS": {
       "IGIL.NS": 0.054255,
-      "BOSCHLTD.NS": 0.045465,
+      "BOSCHLTD.NS": 0.045466,
       "CUPID.NS": 0.037232,
       "J&KBANK.NS": 0.064558,
       "CEMPRO.NS": 0.057617,
@@ -897,12 +897,12 @@
         15884.0,
         16155.37,
         16423.48,
-        16292.38,
+        16292.37,
         16401.35,
         16284.07,
         16582.29,
         16217.38,
-        15983.87,
+        15983.86,
         15313.0,
         14927.42,
         14975.09,
@@ -939,26 +939,26 @@
         18109.39,
         18019.59,
         18074.46,
-        17892.49,
-        17899.55,
+        17892.5,
+        17899.56,
         18125.94,
         17764.58,
         18170.5,
         18836.93,
         18304.05,
         18309.95,
-        18353.73,
+        18353.72,
         17679.58,
         17579.94,
         17709.99,
         17701.52,
         18386.6,
         18789.89,
-        19042.97,
+        19042.98,
         18514.87,
         18418.46,
         18693.73,
-        19880.49,
+        19880.48,
         19453.67,
         19118.56,
         18902.46,
@@ -966,7 +966,7 @@
         19999.07,
         20371.27,
         21385.46,
-        20942.62,
+        20942.61,
         21021.93,
         20950.07,
         21501.91,
@@ -974,8 +974,8 @@
         22495.33,
         22451.41,
         22059.22,
-        23199.44,
-        24652.42,
+        23199.45,
+        24652.41,
         27433.53,
         27584.74,
         28228.32,
