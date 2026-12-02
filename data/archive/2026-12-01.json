@@ -1,6 +1,6 @@
 {
   "site_name": "Samnidhy Sandbox",
-  "generated_on": "2026-12-02T04:06:29+00:00",
+  "generated_on": "2026-12-02T05:39:01+00:00",
   "session_date": "2026-12-01",
   "source": "NSE end-of-day file (picks and session moves); Yahoo Finance via yfinance (price history, P/E, market cap)",
   "trading_days_per_year": 252,
@@ -40,8 +40,8 @@
         "turnover_crore": 970.57
       },
       "latest_close": 7047.5,
-      "trailing_pe": 115.88462,
-      "market_cap": 221822795776,
+      "trailing_pe": 100.47458,
+      "market_cap": 227928571904,
       "history": {
         "first_date": "2021-11-24",
         "trading_days": 1238,
@@ -69,8 +69,8 @@
         "turnover_crore": 1407.85
       },
       "latest_close": 331.8,
-      "trailing_pe": 20.546087,
-      "market_cap": 107333058560,
+      "trailing_pe": 21.06692,
+      "market_cap": 110053900288,
       "history": {
         "first_date": "2021-11-24",
         "trading_days": 1239,
@@ -98,8 +98,8 @@
         "turnover_crore": 1869.51
       },
       "latest_close": 245.26,
-      "trailing_pe": 108.97674,
-      "market_cap": 86171942912,
+      "trailing_pe": 107.99999,
+      "market_cap": 85399592960,
       "history": {
         "first_date": "2024-11-04",
         "trading_days": 511,
@@ -127,7 +127,7 @@
         "turnover_crore": 687.56
       },
       "latest_close": 4371.0,
-      "trailing_pe": 54.710114,
+      "trailing_pe": 55.126007,
       "market_cap": null,
       "history": {
         "first_date": "2021-11-24",
@@ -156,8 +156,8 @@
         "turnover_crore": 513.98
       },
       "latest_close": 5450.0,
-      "trailing_pe": 18.087769,
-      "market_cap": 1084877111296,
+      "trailing_pe": 17.94427,
+      "market_cap": 1076270137344,
       "history": {
         "first_date": "2021-11-24",
         "trading_days": 1239,
@@ -167,7 +167,7 @@
       "annualised_return": 0.101009,
       "total_return": 0.220713,
       "annualised_volatility": 0.267603,
-      "max_drawdown": -0.26816,
+      "max_drawdown": -0.268161,
       "beta": 1.0757
     },
     "ADANIGREEN.NS": {
@@ -185,8 +185,8 @@
         "turnover_crore": 1238.46
       },
       "latest_close": 1215.0,
-      "trailing_pe": 111.76364,
-      "market_cap": 2025038413824,
+      "trailing_pe": 111.2,
+      "market_cap": 2014825807872,
       "history": {
         "first_date": "2021-11-24",
         "trading_days": 1239,
@@ -1478,7 +1478,7 @@
         1335.21,
         1327.5,
         1342.23,
-        1343.16,
+        1343.17,
         1334.12,
         1325.97,
         1324.19,
@@ -1524,7 +1524,7 @@
         2162.69,
         2389.36,
         2484.82,
-        2416.9,
+        2416.89,
         2346.88,
         2411.68,
         2420.91,
@@ -1731,7 +1731,7 @@
         2194.65,
         2283.22,
         2273.09,
-        2325.42,
+        2325.43,
         2421.0,
         2449.69,
         2581.31,
@@ -1742,7 +1742,7 @@
         2809.36,
         2798.74,
         2768.17,
-        2862.89,
+        2862.9,
         2657.33,
         2705.6,
         2641.4,
@@ -1797,7 +1797,7 @@
         5052.56,
         4899.5,
         4837.26,
-        4763.78,
+        4763.77,
         5002.33,
         5067.82,
         5335.69,
