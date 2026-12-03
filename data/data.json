@@ -1,6 +1,6 @@
 {
   "site_name": "Samnidhy Sandbox",
-  "generated_on": "2026-12-02T15:40:01+00:00",
+  "generated_on": "2026-12-03T04:26:58+00:00",
   "session_date": "2026-12-02",
   "source": "NSE end-of-day file (picks and session moves); Yahoo Finance via yfinance (price history, P/E, market cap)",
   "trading_days_per_year": 252,
@@ -40,8 +40,8 @@
         "turnover_crore": 2768.69
       },
       "latest_close": 376.9,
-      "trailing_pe": 23.794191,
-      "market_cap": 124301205504,
+      "trailing_pe": 20.12229,
+      "market_cap": 119387209728,
       "history": {
         "first_date": "2021-11-25",
         "trading_days": 1239,
@@ -69,8 +69,8 @@
         "turnover_crore": 1338.1
       },
       "latest_close": 978.7,
-      "trailing_pe": 23.230476,
-      "market_cap": 113822400512,
+      "trailing_pe": 21.669222,
+      "market_cap": 115043540992,
       "history": {
         "first_date": "2021-11-25",
         "trading_days": 1239,
@@ -98,8 +98,8 @@
         "turnover_crore": 471.94
       },
       "latest_close": 22725.0,
-      "trailing_pe": 24.518267,
-      "market_cap": 299430543360,
+      "trailing_pe": 23.104612,
+      "market_cap": 296861171712,
       "history": {
         "first_date": "2021-11-25",
         "trading_days": 1165,
@@ -127,8 +127,8 @@
         "turnover_crore": 1910.31
       },
       "latest_close": 2227.4,
-      "trailing_pe": 38.17309,
-      "market_cap": 422561447936,
+      "trailing_pe": 40.39088,
+      "market_cap": 423434158080,
       "history": {
         "first_date": "2024-07-10",
         "trading_days": 591,
@@ -156,8 +156,8 @@
         "turnover_crore": 45.26
       },
       "latest_close": 412.5,
-      "trailing_pe": 35.714287,
-      "market_cap": 291218685952,
+      "trailing_pe": 37.074615,
+      "market_cap": 287653462016,
       "history": {
         "first_date": "2024-11-13",
         "trading_days": 505,
@@ -185,8 +185,8 @@
         "turnover_crore": 173.79
       },
       "latest_close": 1785.0,
-      "trailing_pe": 22.90517,
-      "market_cap": 278413377536,
+      "trailing_pe": 23.81581,
+      "market_cap": 275886637056,
       "history": {
         "first_date": "2021-11-25",
         "trading_days": 1239,
@@ -1205,12 +1205,12 @@
         1350.14,
         1387.46,
         1900.93,
-        2150.34,
+        2150.33,
         2188.35,
         2299.07,
         2706.27,
         2552.68,
-        2721.41,
+        2721.42,
         2550.06,
         2458.49,
         2648.01,
@@ -1220,7 +1220,7 @@
         3461.27,
         3772.85,
         3742.01,
-        3692.04,
+        3692.05,
         3803.22,
         4046.0,
         3901.13,
@@ -1251,7 +1251,7 @@
         8143.22,
         8680.81,
         9244.85,
-        9543.33,
+        9543.32,
         9431.66,
         9018.74,
         8796.85,
@@ -1314,7 +1314,7 @@
         14190.21,
         14427.01,
         14269.81,
-        16338.35,
+        16338.34,
         16533.36,
         17780.05,
         16624.89,
@@ -2139,7 +2139,7 @@
         2200.28,
         1957.69,
         1995.13,
-        2144.9,
+        2144.91,
         2040.52,
         2438.47,
         2073.45,
@@ -2152,7 +2152,7 @@
         2163.92,
         2065.41,
         2206.36,
-        2376.72,
+        2376.71,
         2376.81,
         2269.39,
         2237.53,
