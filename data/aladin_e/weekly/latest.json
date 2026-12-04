@@ -1,27 +1,27 @@
 {
  "version": "aladin-e-weekly-1",
  "week": 3,
- "session": "2026-11-27",
- "since": "2026-11-26",
- "sessions_in_week": 1,
+ "session": "2026-12-03",
+ "since": "2026-11-27",
+ "sessions_in_week": 4,
  "account": {
-  "value": 98660.95,
-  "value_week_start": 97677.13,
+  "value": 101588.6,
+  "value_week_start": 98660.95,
   "capital": 100000,
-  "week_pct": 1.01,
-  "since_start_pct": -1.34,
-  "from_peak_pct": -2.45,
-  "peak": 101134.16,
+  "week_pct": 2.97,
+  "since_start_pct": 1.59,
+  "from_peak_pct": 0.0,
+  "peak": 101588.6,
   "cash": 40497.82,
   "positions": 24,
   "costs_paid_total": 113.35
  },
  "nifty500": {
-  "week_pct": -0.57,
-  "since_start_pct": 1.62
+  "week_pct": 0.42,
+  "since_start_pct": 2.05
  },
  "backtest": {
-  "week_band": "not compared: this week had 1 sessions, the back-test range is for 5",
+  "week_band": "not compared: this week had 4 sessions, the back-test range is for 5",
   "since_start_band": "compared at week 4",
   "week_range": {
    "p01": -7.55,
@@ -60,59 +60,59 @@
  "holdings": {
   "best": [
    [
-    "RAYMOND",
-    16.24
-   ],
-   [
     "CUPID",
-    12.9
+    24.39
    ],
    [
-    "WELSPUNLIV",
-    12.85
+    "RATNAVEER",
+    24.36
+   ],
+   [
+    "RAYMOND",
+    19.45
    ]
   ],
   "worst": [
    [
-    "FCL",
-    -19.62
-   ],
-   [
-    "MOREPENLAB",
-    -19.44
+    "SSWL",
+    -17.91
    ],
    [
     "TBZ",
-    -13.54
+    -14.72
+   ],
+   [
+    "FCL",
+    -10.35
    ]
   ]
  },
  "risk": {
   "risk_on": true,
   "invested_share": 0.7,
-  "nifty500_close": 23949.35,
-  "nifty500_ma200": 22812.0,
+  "nifty500_close": 24049.25,
+  "nifty500_ma200": 22825.39,
   "kill": null,
-  "next_rebalance_in_sessions": 51
+  "next_rebalance_in_sessions": 47
  },
  "checks": [
   {
    "rule": "F1",
    "what": "every trading day since the start has a record",
    "ok": false,
-   "detail": "12 trading days checked; missing 2026-11-17, 2026-11-18"
+   "detail": "16 trading days checked; missing 2026-11-17, 2026-11-18"
   },
   {
    "rule": "F1",
    "what": "this evening's run used closing prices (it ran after 15:30 IST)",
    "ok": true,
-   "detail": "run at 2026-11-30T04:53:23Z"
+   "detail": "run at 2026-12-04T03:44:22Z"
   },
   {
    "rule": "S3",
    "what": "cash plus holdings at the close equals the reported value",
    "ok": true,
-   "detail": "Rs 98,661 worked out, Rs 98,661 reported"
+   "detail": "Rs 1,01,589 worked out, Rs 1,01,589 reported"
   },
   {
    "rule": "S3",
@@ -136,7 +136,7 @@
  "rules": {
   "stop": [],
   "fix": [
-   "F1: every trading day since the start has a record: 12 trading days checked; missing 2026-11-17, 2026-11-18"
+   "F1: every trading day since the start has a record: 16 trading days checked; missing 2026-11-17, 2026-11-18"
   ],
   "verdict": "Fix",
   "final": false,
@@ -148,5 +148,5 @@
   "Four weeks cannot show whether model E has an edge; that needs at least a year of live record.",
   "Educational analysis on paper only, not investment advice."
  ],
- "written_utc": "2026-11-30T04:53:25Z"
+ "written_utc": "2026-12-04T03:44:25Z"
 }
