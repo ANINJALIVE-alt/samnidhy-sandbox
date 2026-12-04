@@ -1,6 +1,6 @@
 {
   "site_name": "Samnidhy Sandbox",
-  "generated_on": "2026-12-04T03:34:45+00:00",
+  "generated_on": "2026-12-04T04:45:12+00:00",
   "session_date": "2026-12-03",
   "source": "NSE end-of-day file (picks and session moves); Yahoo Finance via yfinance (price history, P/E, market cap)",
   "trading_days_per_year": 252,
@@ -40,8 +40,8 @@
         "turnover_crore": 1293.9
       },
       "latest_close": 2940.0,
-      "trailing_pe": 76.722336,
-      "market_cap": 197634113536,
+      "trailing_pe": 72.86796,
+      "market_cap": 187705360384,
       "history": {
         "first_date": "2022-11-22",
         "trading_days": 993,
@@ -69,8 +69,8 @@
         "turnover_crore": 620.81
       },
       "latest_close": 872.75,
-      "trailing_pe": 63.426598,
-      "market_cap": 658889703424,
+      "trailing_pe": 63.364826,
+      "market_cap": 658248040448,
       "history": {
         "first_date": "2021-11-26",
         "trading_days": 1239,
@@ -98,8 +98,8 @@
         "turnover_crore": 776.9
       },
       "latest_close": 1320.4,
-      "trailing_pe": 38.86959,
-      "market_cap": 137658105856,
+      "trailing_pe": 39.093315,
+      "market_cap": 138450436096,
       "history": {
         "first_date": "2021-11-26",
         "trading_days": 1239,
@@ -128,7 +128,7 @@
       },
       "latest_close": 193.57,
       "trailing_pe": null,
-      "market_cap": 124642607104,
+      "market_cap": 122421092352,
       "history": {
         "first_date": "2021-11-26",
         "trading_days": 1239,
@@ -156,8 +156,8 @@
         "turnover_crore": 321.89
       },
       "latest_close": 332.0,
-      "trailing_pe": 10.85322,
-      "market_cap": 320933527552,
+      "trailing_pe": 10.951291,
+      "market_cap": 323833528320,
       "history": {
         "first_date": "2021-11-26",
         "trading_days": 1239,
@@ -186,7 +186,7 @@
       },
       "latest_close": 181.76,
       "trailing_pe": null,
-      "market_cap": 476729442304,
+      "market_cap": 465687248896,
       "history": {
         "first_date": "2024-11-13",
         "trading_days": 506,
@@ -867,7 +867,7 @@
         271.65,
         295.13,
         284.85,
-        284.36,
+        284.35,
         273.98,
         263.36,
         262.86,
@@ -1282,7 +1282,7 @@
         1824.16,
         1740.78,
         1741.65,
-        1790.88,
+        1790.87,
         1930.98,
         2010.02,
         1859.43,
@@ -1527,7 +1527,7 @@
         414.78,
         394.17,
         398.44,
-        422.85,
+        422.86,
         419.08,
         433.48,
         428.54,
@@ -1542,7 +1542,7 @@
         413.35,
         421.97,
         400.62,
-        383.88,
+        383.87,
         384.07,
         390.39,
         363.41,
@@ -1816,7 +1816,7 @@
         197.97,
         194.53,
         180.89,
-        182.35,
+        182.36,
         182.25,
         171.56,
         178.61,

@@ -106,13 +106,13 @@
    "rule": "F1",
    "what": "this evening's run used closing prices (it ran after 15:30 IST)",
    "ok": true,
-   "detail": "run at 2026-12-04T03:44:22Z"
+   "detail": "run at 2026-12-04T04:53:53Z"
   },
   {
    "rule": "S3",
    "what": "cash plus holdings at the close equals the reported value",
    "ok": true,
-   "detail": "Rs 1,01,589 worked out, Rs 1,01,589 reported"
+   "detail": "Rs 1,01,609 worked out, Rs 1,01,609 reported"
   },
   {
    "rule": "S3",
@@ -148,5 +148,5 @@
   "Four weeks cannot show whether model E has an edge; that needs at least a year of live record.",
   "Educational analysis on paper only, not investment advice."
  ],
- "written_utc": "2026-12-04T03:44:25Z"
+ "written_utc": "2026-12-04T04:53:54Z"
 }
