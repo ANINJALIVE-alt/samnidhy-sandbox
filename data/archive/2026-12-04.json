@@ -1,6 +1,6 @@
 {
   "site_name": "Samnidhy Sandbox",
-  "generated_on": "2026-12-05T02:51:07+00:00",
+  "generated_on": "2026-12-05T04:32:16+00:00",
   "session_date": "2026-12-04",
   "source": "NSE end-of-day file (picks and session moves); Yahoo Finance via yfinance (price history, P/E, market cap)",
   "trading_days_per_year": 252,
@@ -98,7 +98,7 @@
         "turnover_crore": 1522.55
       },
       "latest_close": 241.09,
-      "trailing_pe": 56.329437,
+      "trailing_pe": 53.694878,
       "market_cap": 1497400868864,
       "history": {
         "first_date": "2025-11-12",
@@ -156,7 +156,7 @@
         "turnover_crore": 331.39
       },
       "latest_close": 212.5,
-      "trailing_pe": 13.34799,
+      "trailing_pe": 14.157228,
       "market_cap": 210542297088,
       "history": {
         "first_date": "2021-11-29",
@@ -614,7 +614,7 @@
         918.73,
         930.27,
         909.2,
-        905.7,
+        905.71,
         874.95,
         960.89,
         855.5,
@@ -703,7 +703,7 @@
         989.25,
         981.61,
         1060.42,
-        1061.0,
+        1060.99,
         1068.2,
         1032.71,
         965.86,
