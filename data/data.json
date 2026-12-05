@@ -1,6 +1,6 @@
 {
   "site_name": "Samnidhy Sandbox",
-  "generated_on": "2026-12-05T04:32:16+00:00",
+  "generated_on": "2026-12-05T14:24:42+00:00",
   "session_date": "2026-12-04",
   "source": "NSE end-of-day file (picks and session moves); Yahoo Finance via yfinance (price history, P/E, market cap)",
   "trading_days_per_year": 252,
@@ -41,7 +41,7 @@
       },
       "latest_close": 709.1,
       "trailing_pe": null,
-      "market_cap": 180647673856,
+      "market_cap": 179297468416,
       "history": {
         "first_date": "2021-11-29",
         "trading_days": 1239,
@@ -69,8 +69,8 @@
         "turnover_crore": 185.34
       },
       "latest_close": 239.71,
-      "trailing_pe": 9.5692625,
-      "market_cap": 75138752512,
+      "trailing_pe": 9.512975,
+      "market_cap": 74696777728,
       "history": {
         "first_date": "2021-11-29",
         "trading_days": 1239,
@@ -98,8 +98,8 @@
         "turnover_crore": 1522.55
       },
       "latest_close": 241.09,
-      "trailing_pe": 53.694878,
-      "market_cap": 1497400868864,
+      "trailing_pe": 56.25233,
+      "market_cap": 1495351296000,
       "history": {
         "first_date": "2025-11-12",
         "trading_days": 262,
@@ -156,7 +156,7 @@
         "turnover_crore": 331.39
       },
       "latest_close": 212.5,
-      "trailing_pe": 14.157228,
+      "trailing_pe": 13.34799,
       "market_cap": 210542297088,
       "history": {
         "first_date": "2021-11-29",
@@ -185,8 +185,8 @@
         "turnover_crore": 118.92
       },
       "latest_close": 299.05,
-      "trailing_pe": 18.737469,
-      "market_cap": 168078770176,
+      "trailing_pe": 18.740602,
+      "market_cap": 168106868736,
       "history": {
         "first_date": "2021-11-29",
         "trading_days": 1237,
@@ -613,8 +613,8 @@
         907.47,
         918.73,
         930.27,
-        909.2,
-        905.71,
+        909.19,
+        905.7,
         874.95,
         960.89,
         855.5,
@@ -703,7 +703,7 @@
         989.25,
         981.61,
         1060.42,
-        1060.99,
+        1061.0,
         1068.2,
         1032.71,
         965.86,
