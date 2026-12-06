@@ -1476,9 +1476,9 @@
    1.12078
   ]
  },
- "generated_utc": "2026-12-06T02:48:20+00:00",
- "generated_ist": "06 Dec 2026, 08:18 AM IST",
- "screened_ist": "06 Dec 2026, 08:18 AM IST",
+ "generated_utc": "2026-12-06T04:35:33+00:00",
+ "generated_ist": "06 Dec 2026, 10:05 AM IST",
+ "screened_ist": "06 Dec 2026, 10:05 AM IST",
  "ranked_on": "closing prices",
  "universe_source": "downloaded",
  "rules": {
@@ -1508,11 +1508,11 @@
   },
   {
    "step": "Complete annual-report data",
-   "count": 272
+   "count": 273
   },
   {
    "step": "Piotroski F-Score 6 or more (out of 9)",
-   "count": 155
+   "count": 156
   },
   {
    "step": "Best 10 by Magic Formula rank",
@@ -1526,7 +1526,7 @@
   "3": 18,
   "4": 35,
   "5": 61,
-  "6": 67,
+  "6": 68,
   "7": 44,
   "8": 29,
   "9": 15
@@ -1544,7 +1544,6 @@
    "NESTLEIND"
   ],
   "download failed (YFRateLimitError)": [
-   "SCHNEIDER",
    "SCI",
    "SHREECEM",
    "SHRIPISTON",
@@ -1669,7 +1668,7 @@
    "magic_rank": 1,
    "rank_roc": 10,
    "rank_ey": 14,
-   "of": 155
+   "of": 156
   },
   {
    "symbol": "NBCC",
@@ -1722,7 +1721,7 @@
    "magic_rank": 2,
    "rank_roc": 9,
    "rank_ey": 19,
-   "of": 155
+   "of": 156
   },
   {
    "symbol": "CASTROLIND",
@@ -1775,7 +1774,7 @@
    "magic_rank": 3,
    "rank_roc": 4,
    "rank_ey": 28,
-   "of": 155
+   "of": 156
   },
   {
    "symbol": "HEROMOTOCO",
@@ -1828,7 +1827,7 @@
    "magic_rank": 4,
    "rank_roc": 17,
    "rank_ey": 21,
-   "of": 155
+   "of": 156
   },
   {
    "symbol": "HINDZINC",
@@ -1881,7 +1880,7 @@
    "magic_rank": 5,
    "rank_roc": 28,
    "rank_ey": 17,
-   "of": 155
+   "of": 156
   },
   {
    "symbol": "ENGINERSIN",
@@ -1934,7 +1933,7 @@
    "magic_rank": 6,
    "rank_roc": 5,
    "rank_ey": 42,
-   "of": 155
+   "of": 156
   },
   {
    "symbol": "NATIONALUM",
@@ -1987,7 +1986,7 @@
    "magic_rank": 7,
    "rank_roc": 39,
    "rank_ey": 8,
-   "of": 155
+   "of": 156
   },
   {
    "symbol": "ESCORTS",
@@ -2040,7 +2039,7 @@
    "magic_rank": 8,
    "rank_roc": 33,
    "rank_ey": 18,
-   "of": 155
+   "of": 156
   },
   {
    "symbol": "OFSS",
@@ -2093,7 +2092,7 @@
    "magic_rank": 9,
    "rank_roc": 3,
    "rank_ey": 52,
-   "of": 155
+   "of": 156
   },
   {
    "symbol": "IRCTC",
@@ -2146,7 +2145,7 @@
    "magic_rank": 10,
    "rank_roc": 16,
    "rank_ey": 43,
-   "of": 155
+   "of": 156
   }
  ]
 }

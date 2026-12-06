@@ -1,6 +1,6 @@
 {
   "site_name": "Samnidhy Sandbox",
-  "generated_on": "2026-12-06T02:45:30+00:00",
+  "generated_on": "2026-12-06T04:32:43+00:00",
   "session_date": "2026-12-04",
   "source": "NSE end-of-day file (picks and session moves); Yahoo Finance via yfinance (price history, P/E, market cap)",
   "trading_days_per_year": 252,
@@ -720,7 +720,7 @@
         1103.01,
         1060.08,
         1077.61,
-        1047.65,
+        1047.64,
         1016.77,
         1041.55,
         1041.35,
