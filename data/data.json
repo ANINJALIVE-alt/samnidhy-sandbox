@@ -1,6 +1,6 @@
 {
   "site_name": "Samnidhy Sandbox",
-  "generated_on": "2026-12-07T02:51:50+00:00",
+  "generated_on": "2026-12-07T04:45:58+00:00",
   "session_date": "2026-12-04",
   "source": "NSE end-of-day file (picks and session moves); Yahoo Finance via yfinance (price history, P/E, market cap)",
   "trading_days_per_year": 252,
@@ -41,7 +41,7 @@
       },
       "latest_close": 709.1,
       "trailing_pe": null,
-      "market_cap": 179297468416,
+      "market_cap": 179259260928,
       "history": {
         "first_date": "2021-11-29",
         "trading_days": 1239,
@@ -69,8 +69,8 @@
         "turnover_crore": 185.34
       },
       "latest_close": 239.71,
-      "trailing_pe": 9.581825,
-      "market_cap": 74696777728,
+      "trailing_pe": 9.591878,
+      "market_cap": 74775142400,
       "history": {
         "first_date": "2021-11-29",
         "trading_days": 1239,
@@ -98,8 +98,8 @@
         "turnover_crore": 1522.55
       },
       "latest_close": 241.09,
-      "trailing_pe": 56.25233,
-      "market_cap": 1495351296000,
+      "trailing_pe": 54.544388,
+      "market_cap": 1449949134848,
       "history": {
         "first_date": "2025-11-12",
         "trading_days": 262,
@@ -127,8 +127,8 @@
         "turnover_crore": 969.21
       },
       "latest_close": 2747.0,
-      "trailing_pe": 71.68581,
-      "market_cap": 184660180992,
+      "trailing_pe": 71.356995,
+      "market_cap": 183813160960,
       "history": {
         "first_date": "2022-11-22",
         "trading_days": 994,
@@ -156,8 +156,8 @@
         "turnover_crore": 331.39
       },
       "latest_close": 212.5,
-      "trailing_pe": 13.34799,
-      "market_cap": 210542297088,
+      "trailing_pe": 13.695979,
+      "market_cap": 216031248384,
       "history": {
         "first_date": "2021-11-29",
         "trading_days": 1239,
@@ -185,8 +185,8 @@
         "turnover_crore": 118.92
       },
       "latest_close": 299.05,
-      "trailing_pe": 18.740602,
-      "market_cap": 168106868736,
+      "trailing_pe": 18.671679,
+      "market_cap": 167488618496,
       "history": {
         "first_date": "2021-11-29",
         "trading_days": 1237,
