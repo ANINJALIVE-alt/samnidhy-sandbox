@@ -1,0 +1,140 @@
+{
+  "session_date": "2026-12-11",
+  "source": {
+    "session_file": "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_11122026.csv",
+    "universe": "https://niftyindices.com/IndexConstituent/ind_nifty500list.csv",
+    "universe_source": "downloaded"
+  },
+  "settings": {
+    "picks": {
+      "gainers_count": 3,
+      "losers_count": 3
+    },
+    "filters": {
+      "universe_name": "NIFTY 500",
+      "universe_url": "https://niftyindices.com/IndexConstituent/ind_nifty500list.csv",
+      "series": [
+        "EQ"
+      ],
+      "min_price": 50,
+      "min_turnover_crore": 10,
+      "max_abs_move_pct": 30,
+      "min_history_years": 1,
+      "exclude_prefixes": [
+        "DUMMY"
+      ],
+      "exclude_symbols": []
+    }
+  },
+  "universe_count": 496,
+  "eligible_count": 429,
+  "gainers": [
+    {
+      "group": "gainer",
+      "rank": 1,
+      "label": "Top Gainer #1",
+      "symbol": "SWIGGY",
+      "yahoo_ticker": "SWIGGY.NS",
+      "name": "Swiggy Ltd.",
+      "industry": "Consumer Services",
+      "prev_close": 192.8,
+      "open": 192.4,
+      "high": 219.72,
+      "low": 191.5,
+      "close": 217.23,
+      "pct_change": 12.6712,
+      "volume": 242289392,
+      "turnover_crore": 5087.03
+    },
+    {
+      "group": "gainer",
+      "rank": 2,
+      "label": "Top Gainer #2",
+      "symbol": "CRAFTSMAN",
+      "yahoo_ticker": "CRAFTSMAN.NS",
+      "name": "Craftsman Automation Ltd.",
+      "industry": "Automobile and Auto Components",
+      "prev_close": 12739.0,
+      "open": 12602.0,
+      "high": 13721.0,
+      "low": 12602.0,
+      "close": 13606.0,
+      "pct_change": 6.8059,
+      "volume": 207984,
+      "turnover_crore": 280.0
+    },
+    {
+      "group": "gainer",
+      "rank": 3,
+      "label": "Top Gainer #3",
+      "symbol": "CARBORUNIV",
+      "yahoo_ticker": "CARBORUNIV.NS",
+      "name": "Carborundum Universal Ltd.",
+      "industry": "Capital Goods",
+      "prev_close": 1035.2,
+      "open": 1122.0,
+      "high": 1185.8,
+      "low": 1076.0,
+      "close": 1088.9,
+      "pct_change": 5.1874,
+      "volume": 13532906,
+      "turnover_crore": 1534.53
+    }
+  ],
+  "losers": [
+    {
+      "group": "loser",
+      "rank": 1,
+      "label": "Top Loser #1",
+      "symbol": "PATANJALI",
+      "yahoo_ticker": "PATANJALI.NS",
+      "name": "Patanjali Foods Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "prev_close": 394.55,
+      "open": 394.4,
+      "high": 397.4,
+      "low": 322.75,
+      "close": 333.5,
+      "pct_change": -15.4733,
+      "volume": 17620224,
+      "turnover_crore": 640.69
+    },
+    {
+      "group": "loser",
+      "rank": 2,
+      "label": "Top Loser #2",
+      "symbol": "PIIND",
+      "yahoo_ticker": "PIIND.NS",
+      "name": "PI Industries Ltd.",
+      "industry": "Chemicals",
+      "prev_close": 1591.0,
+      "open": 1573.0,
+      "high": 1575.9,
+      "low": 1342.8,
+      "close": 1348.1,
+      "pct_change": -15.2671,
+      "volume": 8287247,
+      "turnover_crore": 1183.75
+    },
+    {
+      "group": "loser",
+      "rank": 3,
+      "label": "Top Loser #3",
+      "symbol": "BBOX",
+      "yahoo_ticker": "BBOX.NS",
+      "name": "Black Box Ltd.",
+      "industry": "Information Technology",
+      "prev_close": 1126.05,
+      "open": 1093.0,
+      "high": 1117.5,
+      "low": 1072.0,
+      "close": 1076.1,
+      "pct_change": -4.4359,
+      "volume": 1907141,
+      "turnover_crore": 207.74
+    }
+  ],
+  "skipped": [],
+  "fetched_at_utc": "2026-12-11T15:06:42+00:00",
+  "fetched_at_ist": "11 Dec 2026, 08:36 PM IST"
+}
