@@ -1,6 +1,6 @@
 {
   "site_name": "Samnidhy Sandbox",
-  "generated_on": "2026-12-11T15:06:46+00:00",
+  "generated_on": "2026-12-12T03:17:35+00:00",
   "session_date": "2026-12-11",
   "source": "NSE end-of-day file (picks and session moves); Yahoo Finance via yfinance (price history, P/E, market cap)",
   "trading_days_per_year": 252,
@@ -46,7 +46,7 @@
         "first_date": "2024-11-13",
         "trading_days": 512,
         "years": 2.08,
-        "session_price_from": "Yahoo"
+        "session_price_from": "NSE"
       },
       "annualised_return": -0.300449,
       "total_return": -0.523618,
@@ -75,7 +75,7 @@
         "first_date": "2021-12-06",
         "trading_days": 1238,
         "years": 5.01,
-        "session_price_from": "Yahoo"
+        "session_price_from": "NSE"
       },
       "annualised_return": 0.675682,
       "total_return": 1.919192,
@@ -104,7 +104,7 @@
         "first_date": "2021-12-06",
         "trading_days": 1239,
         "years": 5.01,
-        "session_price_from": "Yahoo"
+        "session_price_from": "NSE"
       },
       "annualised_return": -0.116774,
       "total_return": -0.227171,
@@ -133,12 +133,12 @@
         "first_date": "2021-12-06",
         "trading_days": 1238,
         "years": 5.01,
-        "session_price_from": "Yahoo"
+        "session_price_from": "NSE"
       },
       "annualised_return": -0.24867,
       "total_return": -0.447525,
       "annualised_volatility": 0.291296,
-      "max_drawdown": -0.492018,
+      "max_drawdown": -0.492017,
       "beta": 0.7312
     },
     "PIIND.NS": {
@@ -162,7 +162,7 @@
         "first_date": "2021-12-06",
         "trading_days": 1239,
         "years": 5.01,
-        "session_price_from": "Yahoo"
+        "session_price_from": "NSE"
       },
       "annualised_return": -0.434717,
       "total_return": -0.693888,
@@ -191,7 +191,7 @@
         "first_date": "2021-12-06",
         "trading_days": 1238,
         "years": 5.01,
-        "session_price_from": "Yahoo"
+        "session_price_from": "NSE"
       },
       "annualised_return": 0.409582,
       "total_return": 1.038948,
@@ -306,7 +306,7 @@
       "SWIGGY.NS": 0.006698,
       "CRAFTSMAN.NS": 0.008756,
       "CARBORUNIV.NS": 0.015666,
-      "PATANJALI.NS": 0.084854,
+      "PATANJALI.NS": 0.084853,
       "PIIND.NS": 0.021092,
       "BBOX.NS": 0.032664
     },
@@ -878,7 +878,7 @@
         2376.32,
         2378.21,
         2154.28,
-        2222.32,
+        2222.31,
         2221.47,
         2173.16,
         2283.51,
@@ -1206,7 +1206,7 @@
         1182.56,
         1181.92,
         1172.99,
-        1183.21,
+        1183.2,
         1212.05,
         1245.22,
         1070.39,
@@ -1254,7 +1254,7 @@
         1577.74,
         1606.11,
         1756.51,
-        1680.71,
+        1680.72,
         1653.34,
         1673.78,
         1673.93,
@@ -1273,7 +1273,7 @@
         1455.64,
         1469.02,
         1365.89,
-        1381.21,
+        1381.22,
         1413.94,
         1449.39,
         1401.44,
@@ -1502,7 +1502,7 @@
         520.66,
         526.46,
         534.83,
-        508.41,
+        508.4,
         495.57,
         454.74,
         450.2,
@@ -1663,7 +1663,7 @@
         2543.93,
         2436.27,
         2399.11,
-        2537.24,
+        2537.25,
         2767.94,
         2748.38,
         2810.56,
@@ -1703,7 +1703,7 @@
         3330.02,
         3429.95,
         3397.72,
-        3464.0,
+        3463.99,
         3404.36,
         3365.3,
         3235.65,
@@ -1724,7 +1724,7 @@
         3143.44,
         3335.21,
         3393.06,
-        3351.81,
+        3351.82,
         3226.62,
         3427.89,
         3430.99,
@@ -1787,7 +1787,7 @@
         3744.73,
         3856.23,
         3790.99,
-        4158.39,
+        4158.4,
         4229.46,
         4435.85,
         4385.24,
